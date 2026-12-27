@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="Nathan Maia · Backend Java" width="100%" />
+<img src="BANNER.svg" alt="Nathan Maia · Backend Java" width="100%" />
 
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-nathan.metan.cloud-00f0ff?style=for-the-badge&labelColor=05060f)](https://nathan.metan.cloud)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Nathan%20Maia-ff2bd6?style=for-the-badge&labelColor=05060f)](https://www.linkedin.com/in/nathanmaia/)
